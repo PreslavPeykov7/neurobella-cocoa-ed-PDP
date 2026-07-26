@@ -1,0 +1,1111 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neurobella Cocoa ED — In 30 Days, Restore Rock-Hard, Long-Lasting Erections — Naturally</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --brown:  #3a1a00;
+      --orange: #c85a00;
+      --cream:  #FAF7F0;
+      --warm:   #FFF5D9;
+      --dark:   #121212;
+      --text:   rgba(18,18,18,0.72);
+      --green:  #2a7a2a;
+      --border: #e5e5e5;
+      --blue:   #4a90d9;
+    }
+
+    body {
+      font-family: 'Instrument Sans', ui-sans-serif, system-ui, -apple-system, sans-serif;
+      color: var(--text);
+      background: #fff;
+      font-size: 15px;
+      line-height: 1.5;
+    }
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+
+    /* ── ANNOUNCEMENT BAR ── */
+    .ann-bar {
+      background: var(--brown);
+      color: #fff;
+      text-align: center;
+      padding: 10px 16px;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: .05em;
+    }
+
+    /* ── HEADER ── */
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 40px;
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      background: #fff;
+      z-index: 100;
+    }
+    .logo-text { font-size: 22px; font-weight: 800; color: var(--dark); letter-spacing: -.02em; }
+    .logo-text span { color: var(--orange); }
+    nav { display: flex; gap: 32px; font-size: 13px; font-weight: 600; letter-spacing: .05em; color: var(--dark); text-transform: uppercase; }
+    .cart-icon { font-size: 20px; cursor: pointer; }
+
+    /* ── PRODUCT HERO ── */
+    .product-hero {
+      display: grid;
+      grid-template-columns: 44% 56%;
+      gap: 32px;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 32px 24px 48px;
+    }
+
+    .gallery { display: flex; flex-direction: column; gap: 14px; }
+    .gallery-main {
+      position: relative; background: #f5f5f5; border-radius: 8px;
+      overflow: hidden; aspect-ratio: 1;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .gallery-main img { width: 100%; height: 100%; object-fit: cover; }
+    .gallery-nav {
+      position: absolute; top: 50%; transform: translateY(-50%);
+      display: flex; justify-content: space-between; width: 100%; padding: 0 12px;
+    }
+    .gallery-nav button {
+      background: rgba(255,255,255,.85); border: none; border-radius: 50%;
+      width: 36px; height: 36px; font-size: 18px; cursor: pointer; color: var(--dark);
+    }
+    .gallery-thumbs { display: flex; gap: 8px; overflow-x: auto; }
+    .gallery-thumbs .thumb {
+      width: 72px; height: 72px; border-radius: 6px; border: 2px solid transparent;
+      cursor: pointer; flex-shrink: 0; background: #f0f0f0; overflow: hidden;
+    }
+    .gallery-thumbs .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .gallery-thumbs .thumb.active { border-color: var(--dark); }
+    .quote-block-mobile { display: none; }
+    .quote-block {
+      background: #fff9ec; border-radius: 8px; padding: 22px 28px;
+      font-size: 20px; font-weight: 700; text-align: center; color: var(--dark); line-height: 1.3;
+    }
+    .quote-block .hl { color: var(--orange); }
+
+    .ingr-teaser { display: flex; flex-direction: column; gap: 16px; }
+    .ingr-teaser-item { display: flex; gap: 14px; align-items: flex-start; }
+    .ingr-teaser-item .iti-icon { font-size: 28px; flex-shrink: 0; line-height: 1; margin-top: 2px; }
+    .ingr-teaser-item strong { display: block; font-size: 13px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--dark); }
+    .ingr-teaser-item p { font-size: 13px; color: var(--text); margin-top: 2px; }
+    .btn-dark {
+      display: block; text-align: center; background: #1a1a1a; color: #fff; border: none; border-radius: 6px;
+      padding: 14px; font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; cursor: pointer; margin-top: 4px;
+    }
+
+    .product-info { display: flex; flex-direction: column; gap: 18px; }
+    .review-bar { display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 600; }
+    .stars { color: var(--orange); letter-spacing: -1px; font-size: 18px; }
+    .sold-badge { font-weight: 700; color: var(--dark); }
+    h1.product-title { font-size: 32px; font-weight: 800; color: var(--dark); line-height: 1.2; }
+
+    .checklist { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+    .checklist li { position: relative; padding-left: 26px; font-size: 15px; font-weight: 500; color: var(--dark); line-height: 1.55; }
+    .checklist li::before { content: '✓'; color: var(--orange); font-weight: 700; font-size: 15px; position: absolute; left: 0; top: 3px; line-height: 1; }
+    .checklist li b { display: block; font-weight: 800; color: var(--dark); font-size: 15px; margin-bottom: 3px; letter-spacing: .01em; }
+
+    .bundle-options { display: flex; flex-direction: column; gap: 10px; }
+    .bundle-option {
+      position: relative; border: 2px solid var(--border); border-radius: 10px;
+      padding: 14px 16px; cursor: pointer; display: flex; align-items: center; gap: 14px;
+      transition: border-color .15s, background .15s;
+    }
+    .bundle-option.selected { border-color: #2a4a8a; background: #eef2fb; }
+    .bundle-option input[type=radio] { accent-color: #2a4a8a; width: 18px; height: 18px; flex-shrink: 0; cursor: pointer; }
+    .bundle-label { flex: 1; min-width: 0; }
+    .bundle-label .bundle-name { font-size: 14px; font-weight: 700; color: var(--dark); display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .bundle-save { background: #dce8ff; color: #1a3a70; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 4px; letter-spacing: .03em; white-space: nowrap; }
+    .bundle-gifts { font-size: 12px; color: var(--green); font-weight: 600; margin-top: 4px; }
+    .bundle-price { text-align: right; flex-shrink: 0; }
+    .bundle-price .bp-current { font-size: 20px; font-weight: 800; color: var(--dark); line-height: 1; }
+    .bundle-price .bp-original { text-decoration: line-through; color: var(--text); font-size: 12px; margin-top: 3px; }
+    .bundle-deal-tag {
+      display: inline-block; background: var(--orange); color: #fff;
+      font-size: 10px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; padding: 3px 8px; border-radius: 4px;
+    }
+    .bundle-refill {
+      border: 2px dashed var(--border); border-radius: 10px; padding: 12px 16px;
+      display: flex; align-items: flex-start; gap: 10px; margin-top: 2px; cursor: pointer;
+    }
+    .bundle-refill input[type=checkbox] { accent-color: var(--green); width: 16px; height: 16px; flex-shrink: 0; margin-top: 2px; cursor: pointer; }
+    .bundle-refill-text { font-size: 13px; font-weight: 600; color: var(--dark); line-height: 1.4; }
+    .bundle-refill-text span { display: block; font-size: 11px; font-weight: 400; color: var(--text); margin-top: 2px; }
+
+    .btn-cta {
+      background: var(--orange); color: #fff; border: none; border-radius: 6px;
+      padding: 18px; font-size: 17px; font-weight: 800; letter-spacing: .06em;
+      text-transform: uppercase; cursor: pointer; width: 100%; transition: background .2s;
+    }
+    .btn-cta:hover { background: #a04500; }
+
+    .trust-icons { display: flex; justify-content: space-between; text-align: center; padding: 4px 0; }
+    .trust-icon { display: flex; flex-direction: column; align-items: center; gap: 6px; font-size: 11px; font-weight: 600; color: var(--dark); letter-spacing: .03em; text-transform: uppercase; }
+    .trust-icon svg { width: 28px; height: 28px; opacity: .7; }
+
+    .low-stock { background: #fff; border: 1.5px solid #ccc; border-radius: 12px; padding: 16px 20px; font-size: 14px; text-align: center; }
+    .low-stock h3 { font-size: 14px; font-weight: 700; color: #cc0000; margin-bottom: 6px; letter-spacing: .01em; }
+    .low-stock p { font-size: 14px; color: var(--dark); line-height: 1.6; }
+    .low-stock p strong { font-weight: 700; }
+
+    .faq { border-top: 1px solid var(--border); }
+    .faq-item { border-bottom: 1px solid var(--border); }
+    .faq-item summary {
+      list-style: none; display: flex; justify-content: space-between; align-items: center;
+      padding: 16px 0; font-size: 14px; font-weight: 600; color: var(--dark); cursor: pointer; gap: 12px;
+    }
+    .faq-item summary::after { content: '+'; font-size: 20px; font-weight: 300; flex-shrink: 0; }
+    .faq-item[open] summary::after { content: '−'; }
+    .faq-item p { padding: 0 0 16px; font-size: 14px; color: var(--text); line-height: 1.7; }
+
+    /* UGC VIDEOS */
+    .ugc-videos { display: grid; grid-template-columns: repeat(3,1fr); gap: 10px; }
+    .ugc-card {
+      position: relative; border-radius: 12px; overflow: hidden;
+      aspect-ratio: 9/14; cursor: pointer; background: #1a1a2e;
+    }
+    .ugc-card .ugc-overlay {
+      position: absolute; inset: 0;
+      background: linear-gradient(to bottom, rgba(0,0,0,0) 40%, rgba(0,0,0,0.65) 100%);
+    }
+    .ugc-card .ugc-play {
+      position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%);
+      width: 44px; height: 44px; border-radius: 50%;
+      background: rgba(255,255,255,0.92); display: flex; align-items: center; justify-content: center;
+    }
+    .ugc-card .ugc-play svg { width: 18px; height: 18px; fill: var(--dark); margin-left: 3px; }
+
+    /* EXPERTS / STAT CARDS */
+    .stats-section { background: #fff; padding: 64px 40px; text-align: center; }
+    .stats-section h2 { font-size: 28px; font-weight: 800; color: var(--dark); margin-bottom: 40px; }
+    .stats-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 20px; max-width: 1040px; margin: 0 auto; }
+    .stat-card { background: #fff; border: 1px solid #e8e4de; border-radius: 14px; padding: 32px 24px 28px; display: flex; flex-direction: column; align-items: center; }
+    .doc-avatar { width: 100px; height: 100px; border-radius: 50%; background: #f0ebe3; overflow: hidden; margin-bottom: 16px; border: 3px solid #e8e4de; flex-shrink: 0; display: flex; align-items: center; justify-content: center; font-size: 32px; color: #aaa; }
+    .doc-avatar img { width: 100%; height: 100%; object-fit: cover; object-position: center bottom; }
+    .doc-stars { color: #f5a623; font-size: 14px; letter-spacing: 1px; margin-bottom: 8px; }
+    .stat-card .stat-name { font-size: 15px; font-weight: 800; color: var(--dark); margin-bottom: 6px; }
+    .doc-role { display: inline-flex; align-items: center; gap: 5px; background: #e8f5e9; color: #2a6a2a; font-size: 11px; font-weight: 700; padding: 3px 10px; border-radius: 20px; margin-bottom: 14px; letter-spacing: 0.02em; font-family: monospace; }
+    .doc-role::before { content: '✓'; font-size: 11px; }
+    .stat-card p { font-size: 14px; font-weight: 600; color: #222; line-height: 1.65; text-align: center; font-style: italic; }
+    .stat-card .attribution { font-size: 11px; font-weight: 500; color: var(--text); margin-top: 10px; font-style: normal; text-align: center; line-height: 1.5; }
+
+    /* FEATURED BAR */
+    .featured-bar { padding: 24px 40px; background: #fff; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); text-align: center; }
+    .featured-label { font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #aaa; margin-bottom: 16px; }
+    .featured-logos { display: flex; align-items: center; justify-content: center; gap: 40px; flex-wrap: wrap; }
+    .featured-logos img { height: 44px !important; width: auto !important; max-width: 160px; object-fit: contain; display: block; }
+    /* MEDIA */
+    .testi-section { padding: 28px 40px; background: #fff; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .testi-section h2 { font-size: 40px; font-weight: 800; color: var(--dark); text-align: center; margin-bottom: 40px; }
+    .testi-grid { display: grid; grid-template-columns: repeat(4,1fr); max-width: 1080px; margin: 0 auto; }
+    .testi-card { padding: 0 32px; border-right: 1px solid var(--border); display: flex; flex-direction: column; align-items: center; text-align: center; }
+    .testi-card:last-child { border-right: none; }
+    .media-logo { margin-bottom: 6px; display: flex; align-items: center; justify-content: center; min-height: 48px; }
+    .media-logo img { max-height: 48px; max-width: 140px; object-fit: contain; }
+    .media-logo-text { font-size: 20px; font-weight: 900; color: var(--dark); letter-spacing: -.02em; font-family: Georgia, serif; }
+    .media-tag { font-size: 10px; font-weight: 600; color: var(--text); letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 16px; }
+    .media-divider { width: 32px; height: 2px; background: var(--border); margin: 0 auto 16px; }
+    .testi-card p { font-size: 15px; font-weight: 600; color: #222; line-height: 1.7; font-style: italic; }
+
+    /* TICKER */
+    .ticker-wrap { overflow: hidden; background: var(--orange); padding: 12px 0; }
+    .ticker-track { display: flex; white-space: nowrap; animation: ticker 22s linear infinite; }
+    .ticker-track span { color: #fff; font-size: 13px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; padding: 0 48px; }
+    @keyframes ticker { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+    /* ── TRANSFORMATION TIMELINE ── */
+    .timeline-section { padding: 80px 40px; background: #0d0a07; }
+    .timeline-section h2 { font-family: Georgia, "Times New Roman", serif; font-size: 36px; font-weight: 700; text-align: center; color: #fff; margin-bottom: 12px; }
+    .timeline-intro { text-align: center; font-size: 16px; color: rgba(255,255,255,0.55); max-width: 640px; margin: 0 auto 64px; line-height: 1.7; }
+    .tl-track { max-width: 980px; margin: 0 auto; position: relative; }
+    .tl-track::before { content: ''; position: absolute; left: 50%; top: 0; bottom: 0; width: 2px; background: linear-gradient(to bottom, var(--orange), rgba(200,90,0,0.15)); transform: translateX(-50%); }
+    .tl-row { display: grid; grid-template-columns: 1fr 56px 1fr; gap: 0 28px; margin-bottom: 72px; align-items: start; }
+    .tl-row:last-child { margin-bottom: 0; }
+    .tl-center { display: flex; justify-content: center; padding-top: 2px; position: relative; z-index: 1; }
+    .tl-dot { width: 50px; height: 50px; border-radius: 50%; background: var(--orange); display: flex; align-items: center; justify-content: center; font-size: 22px; color: #fff; font-weight: 700; flex-shrink: 0; box-shadow: 0 0 0 4px #0d0a07, 0 0 0 7px rgba(200,90,0,0.35); }
+    .tl-badge { font-size: 13px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--orange); margin-bottom: 22px; }
+    .tl-benefit { margin-bottom: 26px; }
+    .tl-benefit:last-child { margin-bottom: 0; }
+    .tl-benefit h3 { font-size: 20px; font-weight: 800; color: #fff; margin-bottom: 6px; line-height: 1.3; }
+    .tl-benefit p { font-size: 14px; color: rgba(255,255,255,0.5); line-height: 1.75; }
+    .tl-card { background: #fff; border-radius: 14px; padding: 22px; }
+    .tl-card-top { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 12px; }
+    .tl-avatar { width: 44px; height: 44px; border-radius: 50%; background: #f0ebe3; display: flex; align-items: center; justify-content: center; font-size: 20px; flex-shrink: 0; }
+    .tl-card-name { font-size: 14px; font-weight: 800; color: #1a1a1a; line-height: 1.3; }
+    .tl-card-meta { font-size: 11px; color: #999; margin-top: 2px; }
+    .tl-card-quote { font-size: 13px; color: #444; line-height: 1.75; font-style: italic; }
+
+    /* ── AZTEC HISTORY ── */
+    .aztec-section { background: #fff; padding: 80px 40px 24px; }
+    .aztec-inner { max-width: 740px; margin: 0 auto; }
+    .aztec-eyebrow { font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--orange); margin-bottom: 16px; }
+    .aztec-section h2 { font-family: Georgia, "Times New Roman", serif; font-size: 34px; font-weight: 700; color: var(--dark); line-height: 1.25; margin-bottom: 28px; }
+    .aztec-section p { font-size: 16px; color: #2a2218; line-height: 1.85; margin-bottom: 20px; }
+    .aztec-section p:last-child { margin-bottom: 0; }
+    .aztec-callout {
+      background: #fff; border-left: 4px solid var(--orange); border-radius: 0 8px 8px 0;
+      padding: 18px 24px; margin: 28px 0; font-size: 16px; font-weight: 700;
+      color: var(--dark); line-height: 1.5; font-style: italic;
+    }
+    .aztec-footnote { font-size: 12px; color: var(--text); margin-top: 8px; }
+
+    /* ── CRUSH ── */
+    .crush-section { background: #fff; padding: 0; overflow: hidden; }
+    .crush-inner { display: flex; align-items: center; max-width: 1200px; margin: 0 auto; gap: 0; }
+    .crush-text { flex: 0 0 380px; padding: 48px 40px; }
+    .crush-text h2 { font-size: 36px; font-weight: 900; color: var(--dark); line-height: 1.15; margin-bottom: 20px; letter-spacing: -.01em; }
+    .crush-text h2 em { font-style: normal; color: var(--orange); }
+    .crush-text p { font-size: 15px; color: var(--dark); line-height: 1.8; }
+    .crush-img { flex: 1; }
+    .crush-img img { width: 100%; height: auto; display: block; object-fit: contain; }
+    /* ── SCIENCE ── */
+    .science-section { padding: 72px 40px; }
+    .science-section h2 { font-family: Georgia, "Times New Roman", serif; font-size: 36px; font-weight: 700; text-align: center; color: var(--dark); margin-bottom: 8px; }
+    .science-intro { text-align: center; font-size: 15px; color: var(--text); margin-bottom: 36px; max-width: 600px; margin-left: auto; margin-right: auto; }
+    .papers-row { display: flex; align-items: center; gap: 10px; max-width: 680px; margin: 0 auto 48px; }
+    .papers-badge { flex-shrink: 0; display: flex; align-items: center; justify-content: center; }
+    .papers-badge img { width: 72px; height: auto; }
+    .paper-img { flex: 1; min-width: 0; border: 1px solid #ddd; border-radius: 4px; box-shadow: 0 2px 8px rgba(0,0,0,0.10); overflow: hidden; }
+    .paper-img img { width: 100%; height: auto; display: block; }
+    .proven-wrap { max-width: 680px; margin: 0 auto 40px; }
+    .proven-label { font-size: 16px; font-weight: 900; color: var(--orange); text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 16px; }
+    .sci-stats { display: flex; flex-direction: column; gap: 14px; }
+    .sci-stat { display: flex; align-items: flex-start; gap: 14px; font-size: 15px; color: var(--dark); line-height: 1.5; }
+    .sci-stat .arr { font-size: 22px; flex-shrink: 0; }
+    .sci-stat strong { color: var(--orange); }
+
+    .reg-stamp {
+      background: #f0f5ff; border-radius: 12px; padding: 28px 32px;
+      max-width: 680px; margin: 40px auto 0;
+    }
+    .reg-stamp h3 { font-size: 16px; font-weight: 800; color: var(--dark); margin-bottom: 12px; letter-spacing: .02em; }
+    .reg-stamp p { font-size: 15px; color: var(--text); line-height: 1.75; }
+    .reg-stamp p strong { color: var(--orange); }
+
+    .cta-block { text-align: center; margin-top: 40px; }
+    .cta-btn-big { display: inline-block; background: var(--orange); color: #fff; font-size: 18px; font-weight: 900; letter-spacing: 0.06em; text-transform: uppercase; padding: 18px 48px; border-radius: 8px; border: none; cursor: pointer; margin-bottom: 16px; }
+    .deal-row { display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 4px; }
+    .deal-label { font-size: 15px; font-weight: 800; color: var(--dark); letter-spacing: 0.04em; text-transform: uppercase; }
+    .countdown-timer { font-size: 18px; font-weight: 900; color: #e00; letter-spacing: 0.05em; }
+
+    /* ── COMPARISON ── */
+    .comparison { padding: 72px 40px; background: #fff; }
+    .comparison h2 { font-family: Georgia, "Times New Roman", serif; font-size: 36px; font-weight: 700; text-align: center; color: var(--dark); margin-bottom: 36px; }
+    .comp-wrap { overflow-x: auto; }
+    .comp-table { width: 100%; max-width: 960px; margin: 0 auto; border-collapse: collapse; font-size: 13px; }
+    .comp-table th { padding: 14px 12px; font-size: 12px; font-weight: 700; text-align: center; text-transform: uppercase; letter-spacing: .04em; border-bottom: 2px solid var(--dark); }
+    .comp-table th:first-child { text-align: left; }
+    .comp-table th.hcol { background: var(--orange); color: #fff; border-radius: 8px 8px 0 0; }
+    .comp-table td { padding: 13px 12px; text-align: center; border-bottom: 1px solid var(--border); vertical-align: top; color: var(--text); line-height: 1.5; }
+    .comp-table td:first-child { text-align: left; font-weight: 700; color: var(--dark); font-size: 13px; white-space: nowrap; }
+    .comp-table td.hcol { background: rgba(200,90,0,.05); font-weight: 600; color: var(--dark); }
+    .comp-table .win { color: var(--green); font-weight: 700; }
+    .comp-table .lose { color: #cc0000; }
+
+    /* ── TESTIMONIALS ── */
+    .testi-reviews { padding: 72px 40px; background: #fff; }
+    .testi-reviews h2 { font-family: Georgia, "Times New Roman", serif; font-size: 36px; font-weight: 700; text-align: center; color: var(--dark); margin-bottom: 8px; }
+    .testi-reviews .testi-sub { text-align: center; font-size: 15px; color: var(--text); margin-bottom: 40px; }
+    .testi-masonry { columns: 3; column-gap: 16px; max-width: 1000px; margin: 0 auto; }
+    .testi-masonry .testi-card {
+      break-inside: avoid; background: #fff; border: 1px solid #e8e8e8;
+      border-radius: 12px; overflow: hidden; margin-bottom: 16px; padding: 0;
+      display: block; text-align: left;
+    }
+    .testi-photo { width: 100%; aspect-ratio: 4/3; background: #f0f0f0; overflow: hidden; }
+    .testi-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .testi-photo-empty { width: 100%; aspect-ratio: 4/3; background: #f0f0f0; display: flex; align-items: center; justify-content: center; color: #ccc; font-size: 48px; }
+    .testi-body { padding: 18px 20px 20px; }
+    .testi-reviewer { font-size: 14px; font-weight: 800; color: var(--dark); }
+    .testi-meta { font-size: 11px; color: var(--text); margin-bottom: 8px; }
+    .testi-stars { color: #f5a623; font-size: 14px; letter-spacing: 1px; margin-bottom: 10px; }
+    .testi-headline { font-size: 14px; font-weight: 800; color: var(--dark); margin-bottom: 8px; line-height: 1.3; }
+    .testi-masonry .testi-card p { font-size: 13px; color: #333; line-height: 1.65; margin: 0; }
+    @media (max-width: 900px) { .testi-masonry { columns: 2; } }
+    @media (max-width: 500px) { .testi-masonry { columns: 1; } }
+
+    /* ── GUARANTEE ── */
+    .guarantee { padding: 40px 40px 80px; background: #fff; }
+    .guarantee-inner { display: grid; grid-template-columns: 1fr 360px; gap: 56px; max-width: 1100px; margin: 0 auto; align-items: center; }
+    .guarantee-copy h2 { font-family: Georgia, "Times New Roman", serif; font-size: 36px; font-weight: 700; color: var(--dark); margin-bottom: 24px; line-height: 1.2; }
+    .guarantee-copy p { font-size: 16px; color: var(--text); line-height: 1.8; margin-bottom: 16px; }
+    .guarantee-copy a { color: var(--orange); font-weight: 700; text-decoration: underline; }
+    .guarantee-copy .phone { font-weight: 700; color: var(--dark); }
+    .guarantee-img { border-radius: 16px; overflow: hidden; }
+    .guarantee-img img { width: 100%; height: auto; display: block; }
+    @media (max-width: 680px) {
+      .guarantee-inner { grid-template-columns: 1fr; }
+      .guarantee-img { max-width: 400px; margin: 0 auto; }
+    }
+
+    /* ── FULL FAQ ── */
+    .full-faq { padding: 72px 40px; max-width: 820px; margin: 0 auto; padding-bottom: 120px; }
+    .full-faq h2 { font-family: Georgia, "Times New Roman", serif; font-size: 32px; font-weight: 700; color: var(--dark); margin-bottom: 28px; text-align: center; }
+
+    /* ── STICKY BAR ── */
+    .sticky-bar {
+      position: fixed; bottom: 0; left: 0; right: 0;
+      background: #fff; border-top: 1px solid var(--border);
+      padding: 10px 24px; display: flex; align-items: center; justify-content: space-between;
+      z-index: 200; gap: 16px;
+    }
+    .sticky-sub { background: var(--cream); border-radius: 6px; padding: 6px 12px; display: flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 600; }
+    .sticky-sub .off-tag { background: var(--orange); color: #fff; font-size: 11px; font-weight: 700; padding: 2px 6px; border-radius: 3px; }
+    .sticky-trust { display: flex; gap: 20px; }
+    .sticky-trust span { font-size: 12px; color: var(--text); display: flex; align-items: center; gap: 6px; }
+    .sticky-cta { background: var(--orange); color: #fff; border: none; border-radius: 6px; padding: 14px 28px; font-size: 15px; font-weight: 800; cursor: pointer; letter-spacing: .05em; text-transform: uppercase; white-space: nowrap; }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 900px) {
+      .product-hero { grid-template-columns: 1fr; }
+      .stats-grid, .testi-grid { grid-template-columns: 1fr; }
+      .timeline-grid::before { left: 22px; }
+      .timeline-dot { width: 46px; height: 46px; font-size: 9px; }
+    }
+    @media (max-width: 600px) {
+      html, body { overflow-x: hidden; max-width: 100%; }
+      .ingr-teaser { display: none; }
+      header { padding: 12px 16px; }
+      nav { display: none; }
+      .product-hero { padding: 12px 16px 24px; gap: 16px; }
+      .gallery { min-width: 0; width: 100%; overflow: hidden; }
+      .gallery-main { aspect-ratio: 1; }
+      .gallery-thumbs { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+      .gallery-thumbs .thumb { width: 56px; height: 56px; flex-shrink: 0; }
+      .gallery .quote-block:not(.quote-block-mobile) { display: none; }
+      .quote-block-mobile { display: block; font-size: 16px; padding: 14px 16px; margin-top: 16px; }
+      h1.product-title { font-size: 22px; }
+      .checklist li { display: block; padding-left: 26px; position: relative; font-size: 15px; }
+      .checklist li::before { position: absolute; left: 0; top: 1px; }
+      .sticky-bar { padding: 10px 16px; gap: 10px; }
+      .sticky-trust { display: none; }
+      .sticky-sub { font-size: 11px; padding: 5px 8px; }
+      .sticky-cta { padding: 12px 16px; font-size: 13px; white-space: nowrap; }
+      .testi-section { padding: 36px 0; }
+      .testi-section h2 { font-size: 26px; margin-bottom: 20px; padding: 0 20px; }
+      .testi-grid {
+        display: flex; flex-direction: row; overflow-x: auto;
+        scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch;
+        gap: 12px; padding: 0 20px 16px; scrollbar-width: none;
+      }
+      .testi-grid::-webkit-scrollbar { display: none; }
+      .testi-grid .testi-card {
+        min-width: calc(100vw - 60px); max-width: calc(100vw - 60px);
+        width: calc(100vw - 60px); scroll-snap-align: start; flex-shrink: 0;
+        box-sizing: border-box; border: 1px solid #e8e4de; border-radius: 12px;
+        padding: 28px 20px; margin-bottom: 0;
+        display: flex; flex-direction: column; align-items: center; text-align: center;
+      }
+      .testi-grid .testi-card p { font-size: 14px; font-style: italic; }
+      .press-dots { display: flex; justify-content: center; gap: 8px; margin-top: 4px; }
+      .press-dots span { width: 8px; height: 8px; border-radius: 50%; background: #ddd; cursor: pointer; transition: background .2s; }
+      .press-dots span.active { background: var(--dark); }
+      .stats-section { padding: 36px 0 36px; }
+      .stats-section h2 { font-size: 20px; margin-bottom: 24px; padding: 0 20px; }
+      .stats-grid {
+        display: flex; flex-direction: row; overflow-x: auto;
+        scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch;
+        gap: 12px; padding: 0 20px 16px; scrollbar-width: none;
+      }
+      .stats-grid::-webkit-scrollbar { display: none; }
+      .stat-card {
+        min-width: calc(100vw - 40px); max-width: calc(100vw - 40px);
+        width: calc(100vw - 40px); scroll-snap-align: start; padding: 24px 16px 20px;
+        flex-shrink: 0; box-sizing: border-box;
+      }
+      .stats-dots { display: flex; justify-content: center; gap: 8px; margin-top: 4px; }
+      .stats-dots span { width: 8px; height: 8px; border-radius: 50%; background: #ddd; cursor: pointer; transition: background .2s; }
+      .stats-dots span.active { background: var(--dark); }
+      .science-section { padding: 40px 20px 24px; }
+      .science-section h2 { font-size: 26px; }
+      .timeline-section { padding: 48px 20px; }
+      .timeline-section h2 { font-size: 26px; }
+      .timeline-intro { font-size: 15px; margin-bottom: 36px; }
+      .timeline-item { gap: 20px; }
+      .timeline-body h3 { font-size: 16px; }
+      .timeline-body p { font-size: 14px; }
+      .aztec-section { padding: 48px 20px; }
+      .aztec-section h2 { font-size: 26px; }
+      .aztec-section p { font-size: 15px; }
+      .comparison { padding: 36px 20px; }
+      .comparison h2 { font-size: 26px; margin-bottom: 20px; }
+      .testi-reviews { padding: 40px 16px; }
+      .testi-reviews h2 { font-size: 26px; }
+      .testi-masonry { columns: 1; }
+      .guarantee { padding: 48px 20px; }
+      .guarantee-copy h2 { font-size: 28px; }
+      .cta-btn-big { width: 100%; box-sizing: border-box; font-size: 16px; padding: 16px 24px; }
+      .full-faq { padding: 36px 20px 100px; }
+      .full-faq h2 { font-size: 26px; }
+      .reg-stamp { padding: 20px; margin-left: 0; margin-right: 0; }
+
+      /* ── TIMELINE MOBILE ── */
+      .tl-track::before { display: none; }
+      .timeline-section { padding: 48px 16px; }
+      .timeline-section h2 { font-size: 26px; margin-bottom: 12px; }
+      .tl-row {
+        display: grid;
+        grid-template-columns: 44px 1fr;
+        grid-template-rows: auto auto;
+        margin-bottom: 40px;
+        gap: 0;
+      }
+      .tl-center {
+        display: flex !important;
+        grid-column: 1;
+        grid-row: 1 / 3;
+        flex-direction: column;
+        align-items: center;
+        padding-top: 2px;
+        position: relative;
+      }
+      .tl-center::after {
+        content: '';
+        flex: 1;
+        width: 2px;
+        background: rgba(200,90,0,0.3);
+        margin-top: 10px;
+        min-height: 40px;
+      }
+      .tl-dot { width: 38px; height: 38px; font-size: 14px; flex-shrink: 0; }
+      .tl-left {
+        grid-column: 2;
+        grid-row: 1;
+        padding-left: 14px;
+        padding-top: 0;
+        width: 100%;
+      }
+      .tl-right {
+        grid-column: 2;
+        grid-row: 2;
+        padding-left: 14px;
+        padding-top: 20px;
+        width: 100%;
+      }
+      .tl-badge { font-size: 11px; margin-bottom: 14px; }
+      .tl-benefit { margin-bottom: 20px; }
+      .tl-benefit h3 { font-size: 17px; }
+      .tl-benefit p { font-size: 14px; }
+      .tl-card { border-radius: 12px; padding: 18px; }
+      .tl-card-quote { font-size: 13px; }
+      .tl-avatar { width: 40px; height: 40px; }
+      /* Week 3-8 row: swap so benefits show before the testimonial card */
+      .tl-row:nth-child(2) .tl-left { grid-row: 2; padding-top: 36px; }
+      .tl-row:nth-child(2) .tl-right { grid-row: 1; }
+
+      /* ── FEATURED BAR MOBILE ── */
+      .featured-bar { padding: 20px 16px; }
+      .featured-logos { gap: 16px 24px; }
+      .featured-logos img { height: 26px !important; max-width: 100px; }
+
+      /* ── CRUSH SECTION MOBILE ── */
+      .crush-inner { flex-direction: column; }
+      .crush-text { flex: none; width: 100%; padding: 32px 20px 20px; }
+      .crush-text h2 { font-size: 26px; }
+      .crush-text p { font-size: 14px; }
+      .crush-img { width: 100%; margin-left: 0; margin-right: 0; }
+      .crush-img picture, .crush-img img { display: block; width: 100%; height: auto; }
+
+      /* ── COMPARISON MOBILE ── */
+      .comparison { padding: 32px 0; }
+      .comparison img { border-radius: 0 !important; max-width: 100% !important; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- Announcement Bar -->
+
+
+<!-- PRODUCT HERO -->
+<div class="product-hero">
+
+  <!-- LEFT: Gallery -->
+  <div class="gallery">
+    <div class="gallery-main">
+      <img id="mainImgEl" src="images/img1.jpeg" alt="Neurobella Cocoa ED Formula">
+      <div class="gallery-nav">
+        <button onclick="changeImg(-1)">‹</button>
+        <button onclick="changeImg(1)">›</button>
+      </div>
+    </div>
+
+    <div class="gallery-thumbs" id="thumbs">
+      <div class="thumb active" onclick="setImg(0,this)"><img src="images/img1.jpeg" alt=""></div>
+      <div class="thumb" onclick="setImg(1,this)"><img src="images/img2.jpeg" alt=""></div>
+      <div class="thumb" onclick="setImg(2,this)"><img src="images/img3.jpeg" alt=""></div>
+      <div class="thumb" onclick="setImg(3,this)"><img src="images/img4.jpeg" alt=""></div>
+      <div class="thumb" onclick="setImg(4,this)"><img src="images/img5.jpeg" alt=""></div>
+      <div class="thumb" onclick="setImg(5,this)"><img src="images/img6.jpeg" alt=""></div>
+      <div class="thumb" onclick="setImg(6,this)"><img src="images/img7.jpeg" alt=""></div>
+      <div class="thumb" onclick="setImg(7,this)"><img src="images/img8.jpeg" alt=""></div>
+      <div class="thumb" onclick="setImg(8,this)"><img src="images/img9.jpeg" alt=""></div>
+      <div class="thumb" onclick="setImg(9,this)"><img src="images/img10.jpeg" alt=""></div>
+      <div class="thumb" onclick="setImg(10,this)"><img src="images/img11.jpeg" alt=""></div>
+    </div>
+
+    <div class="quote-block">
+      "<span class="hl">45,000+</span> Men Are Finally Getting Hard — And Staying Hard — Without a Single Blue Pill"
+    </div>
+
+    <div class="ingr-teaser">
+      <div class="ingr-teaser-item">
+        <span class="iti-icon">🍫</span>
+        <div>
+          <strong>1,200mg Cocoa Flavanols — 6× the EFSA Dose</strong>
+          <p>The same compounds Harvard tracked across 25,096 men for 10 years — at a therapeutic dose that actually moves the needle.</p>
+        </div>
+      </div>
+      <div class="ingr-teaser-item">
+        <span class="iti-icon">🔬</span>
+        <div>
+          <strong>200+ Clinical Studies. 30 Years of Evidence.</strong>
+          <p>EFSA-approved for healthy blood vessel function. Not a trending herb — the most clinically validated nitric oxide compound on earth.</p>
+        </div>
+      </div>
+      <div class="ingr-teaser-item">
+        <span class="iti-icon">🛡</span>
+        <div>
+          <strong>90-Day Money-Back Guarantee</strong>
+          <p>Get harder or get every penny back — no interrogation, no hoops, even on empty bottles.</p>
+        </div>
+      </div>
+      <button class="btn-dark">SEE THE RESEARCH</button>
+    </div>
+  </div>
+
+  <!-- RIGHT: Product info -->
+  <div class="product-info">
+
+    <div class="review-bar">
+      <span class="stars">★★★★★</span>
+      <span style="color:var(--text);font-size:13px;">(2,841 reviews)</span>
+      <span class="sold-badge">45,000+ MEN</span>
+    </div>
+
+    <h1 class="product-title">IN 30 DAYS — Restore The Rock-Hard, Long-Lasting Erections Of Your Youth — Naturally</h1>
+
+    <ul class="checklist">
+      <li><b>Erections so hard you could hammer nails with it</b> — the kind of steel-pipe firmness you haven't felt since your early 20s</li>
+      <li><b>Give her the most intense, mind-blowing sex of your entire marriage</b> — pounding her with raw, dominant power until she's shaking and can't form words</li>
+      <li><b>Go round after round like you're in your prime</b> — explosive stamina that turns one disappointing attempt into an all-night marathon she won't stop talking about</li>
+      <li><b>Bring her to shuddering, body-shaking orgasms OVER AND OVER</b> — the kind she didn't think you could give her anymore, the kind that makes her addicted to you</li>
+    </ul>
+
+    <div class="bundle-options">
+      <label class="bundle-option selected">
+        <input type="radio" name="bundle" checked>
+        <div class="bundle-label">
+          <div class="bundle-name">Buy 1 <span class="bundle-save">SAVE 52%</span> <span class="bundle-deal-tag">SUMMER DEAL</span></div>
+        </div>
+        <div class="bundle-price">
+          <div class="bp-current">$33.74</div>
+          <div class="bp-original">$69.99</div>
+        </div>
+      </label>
+
+      <label class="bundle-option">
+        <input type="radio" name="bundle">
+        <div class="bundle-label">
+          <div class="bundle-name">Buy 2, get 1 free <span class="bundle-save">SAVE 68%</span></div>
+          <div class="bundle-gifts">+ 2 Free Gifts</div>
+        </div>
+        <div class="bundle-price">
+          <div class="bp-current">$67.48</div>
+          <div class="bp-original">$209.97</div>
+        </div>
+      </label>
+
+      <label class="bundle-option">
+        <input type="radio" name="bundle">
+        <div class="bundle-label">
+          <div class="bundle-name">Buy 3, get 2 free <span class="bundle-save">SAVE 71%</span></div>
+          <div class="bundle-gifts">+ 3 Free Gifts</div>
+        </div>
+        <div class="bundle-price">
+          <div class="bp-current">$101.22</div>
+          <div class="bp-original">$349.95</div>
+        </div>
+      </label>
+
+      <label class="bundle-refill">
+        <input type="checkbox">
+        <div class="bundle-refill-text">
+          Save 40% with Subscribe &amp; Save
+          <span>Zero Commitment · Cancel Anytime</span>
+        </div>
+      </label>
+    </div>
+
+    <button class="btn-cta">ADD TO CART — $33.74</button>
+
+    <div class="quote-block quote-block-mobile">
+      "<span class="hl">45,000+</span> Men Are Finally Getting Hard — And Staying Hard — Without a Single Blue Pill"
+    </div>
+
+    <!-- Clinical Trial Results -->
+    <img src="images/clinical-trial-results.jpeg" alt="Clinical trial results" style="width:100%;max-width:500px;border-radius:10px;display:block;margin:12px auto;">
+
+
+    <div class="trust-icons">
+      <div class="trust-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/></svg>
+        FREE SHIPPING<br>OVER $50
+      </div>
+      <div class="trust-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="3" width="15" height="13" rx="1"/><path d="M16 8h4l3 5v4h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+        FAST 2–7 DAYS<br>DELIVERY
+      </div>
+      <div class="trust-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        90-DAY MONEY<br>BACK GUARANTEE
+      </div>
+    </div>
+
+    <div class="low-stock">
+      <h3>ⓘ SUPPLY NOTICE</h3>
+      <p>Cocoa flavanol extract requires high-concentration sourcing. <strong>We've sold out 6 times this year.</strong> Secure your supply before the next restock delay.<br><strong>Recommended:</strong> Subscribe to never run out.</p>
+    </div>
+
+    <!-- Short FAQ -->
+    <div class="faq">
+      <details class="faq-item">
+        <summary>How long until I notice a difference?</summary>
+        <p>Most men notice something within 2–4 weeks — better morning erections, improved firmness, more "responsiveness" when the moment hits. Give it the full 90 days. Your blood vessel lining didn't go numb overnight, and it won't wake back up overnight either. But when it does? The results compound from there.</p>
+      </details>
+      <details class="faq-item">
+        <summary>What makes this different from Viagra or Cialis?</summary>
+        <p>Those drugs block the breakdown of your erection signal. Problem is — if your body isn't producing enough signal in the first place, blocking the breakdown doesn't help much. It's like turning up the volume on a radio with no signal. You just get louder static. This works upstream. It restores actual nitric oxide production at the source. Your body's own system starts working again — no planning, no timing, no side effects.</p>
+      </details>
+      <details class="faq-item">
+        <summary>What makes this different from other "natural" ED supplements?</summary>
+        <p>Most use L-Arginine, Horny Goat Weed, Tribulus — ingredients with minimal human evidence and no clear mechanism. Cocoa flavanols have 200+ clinical studies spanning 30 years, a 25,000-man Harvard study, and an official EFSA-approved health claim for blood vessel function. This isn't the same category.</p>
+      </details>
+      <details class="faq-item">
+        <summary>What's your guarantee?</summary>
+        <p>90 days. Full refund. Even on empty bottles. Email <a href="mailto:support@neuro-bella.com" style="color:var(--orange);">support@neuro-bella.com</a> and you'll get every penny back — no interrogation, no runaround. Less than 1% of customers ever ask.</p>
+      </details>
+      <details class="faq-item">
+        <summary>I'm 60+ — is it too late for this to help?</summary>
+        <p>No. In one study, 60-year-old men regained the vascular function of 30-year-olds after consistent supplementation. As long as your blood vessels are still intact, they can be woken back up. And one study showed 89% of men with ED have the exact type of vascular dysfunction cocoa flavanols target.</p>
+      </details>
+      <details class="faq-item">
+        <summary>I've tried everything already. Why would this work?</summary>
+        <p>Because everything you've tried has either masked the symptom (drugs) or targeted the wrong thing (testosterone, libido, random herbs). This goes after the actual broken mechanism: your blood vessel lining. The tissue that's supposed to sense arousal and open the floodgates. Nothing you've tried before has addressed that specifically. This does.</p>
+      </details>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- AS FEATURED IN -->
+<div class="featured-bar">
+  <p class="featured-label">As Featured In</p>
+  <div class="featured-logos">
+    <img src="images/logo-featured-1.png" alt="Men's Health">
+    <img src="images/logo-featured-4.png" alt="BBC" style="height:40px !important;">
+    <img src="images/logo-featured-3.png" alt="The Guardian">
+    <img src="images/logo-featured-2.png" alt="Healthline">
+    <img src="images/logo-featured-5.png" alt="Harvard" style="height:40px !important;">
+  </div>
+</div>
+
+<!-- TICKER / GUARANTEE BANNER -->
+<div class="ticker-wrap">
+  <div class="ticker-track">
+    <span>HARDER ERECTIONS IN 90 DAYS — OR EVERY PENNY BACK, NO QUESTIONS ASKED</span>
+    <span>HARDER ERECTIONS IN 90 DAYS — OR EVERY PENNY BACK, NO QUESTIONS ASKED</span>
+    <span>HARDER ERECTIONS IN 90 DAYS — OR EVERY PENNY BACK, NO QUESTIONS ASKED</span>
+    <span>HARDER ERECTIONS IN 90 DAYS — OR EVERY PENNY BACK, NO QUESTIONS ASKED</span>
+    <span>HARDER ERECTIONS IN 90 DAYS — OR EVERY PENNY BACK, NO QUESTIONS ASKED</span>
+    <span>HARDER ERECTIONS IN 90 DAYS — OR EVERY PENNY BACK, NO QUESTIONS ASKED</span>
+  </div>
+</div>
+
+<!-- TRANSFORMATION TIMELINE -->
+<div class="timeline-section">
+  <h2>Here's What Happens After You Start Taking Neurobella</h2>
+  <p class="timeline-intro">Restoring blood flow to where it hasn't been in years creates a cascade of changes. Not overnight. But steadily. Measurably. In a way you and your partner will both notice.</p>
+
+  <div class="tl-track">
+
+    <!-- WEEK 1–2 -->
+    <div class="tl-row">
+      <div class="tl-left">
+        <div class="tl-badge">WEEK 1–2</div>
+        <div class="tl-benefit">
+          <h3>Nitric Oxide Floods Your System</h3>
+          <p>Measurable NO increase within 2 hours of your first dose. The vessels feeding your cock start receiving signals they've been ignoring for years. Something's waking up down there.</p>
+        </div>
+        <div class="tl-benefit">
+          <h3>The Fog Lifts</h3>
+          <p>You feel sharper. More alive. Like your brain and body had been running on fumes and just got filled with premium fuel. The drive comes back — not just sexual, but EVERYTHING. You're more present. More aggressive. More... you.</p>
+        </div>
+        <div class="tl-benefit">
+          <h3>Blood Pressure Starts Dropping</h3>
+          <p>Your vessel lining begins responding again. Relaxing. Opening. The machinery is warming up — and while you can't see what's happening yet, your body knows.</p>
+        </div>
+      </div>
+      <div class="tl-center"><div class="tl-dot">✓</div></div>
+      <div class="tl-right">
+        <div class="tl-card">
+          <div class="tl-card-top">
+            <div class="tl-avatar"><img src="images/avatar-tom.jpg" alt="Tom S." style="width:100%;height:100%;object-fit:cover;border-radius:50%;"></div>
+            <div>
+              <div class="tl-card-name">Tom S. (49 years old)</div>
+              <div class="tl-card-meta">Verified Customer</div>
+            </div>
+          </div>
+          <p class="tl-card-quote">"Honestly I didn't expect much the first week. But by day 10 or so I noticed I was waking up... alert. Not groggy. Had more energy through the day without crashing at 3pm. And then one morning I woke up with wood for the first time in I don't know how long. Didn't think much of it until it kept happening."</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- WEEK 3–8 -->
+    <div class="tl-row">
+      <div class="tl-left">
+        <div class="tl-card">
+          <div class="tl-card-top">
+            <div class="tl-avatar"><img src="images/avatar-week1-left.jpg" alt="Steve P." style="width:100%;height:100%;object-fit:cover;border-radius:50%;"></div>
+            <div>
+              <div class="tl-card-name">Steve P. (56 years old)</div>
+              <div class="tl-card-meta">Verified Customer</div>
+            </div>
+          </div>
+          <p class="tl-card-quote">"The morning wood came back around day 12. I actually just laid there for a second like... huh. That hasn't happened in months. Maybe longer. Told my wife and she just smiled. I think she's more excited about this than I am."</p>
+        </div>
+      </div>
+      <div class="tl-center"><div class="tl-dot">✓</div></div>
+      <div class="tl-right">
+        <div class="tl-badge">WEEK 3–8</div>
+        <div class="tl-benefit">
+          <h3>Morning Wood Like You're 18 Again</h3>
+          <p>You wake up HARD. Rock hard. The kind of hard you forgot your body could do. It's not a fluke — it happens again the next morning. And the next. That signal you thought was gone forever? It's back. And it means everything downstream is working.</p>
+        </div>
+        <div class="tl-benefit">
+          <h3>Erections That Could Hammer Nails</h3>
+          <p>Thicker. Harder. Veins bulging. Head swollen. You're not losing it halfway through anymore — you're staying rock solid the ENTIRE time. She doesn't say anything at first. She doesn't have to. The way she grabs the sheets tells you everything.</p>
+        </div>
+        <div class="tl-benefit">
+          <h3>You Stop Avoiding Sex. You Start Wanting It.</h3>
+          <p>A thought is enough. A touch. A look from her across the room. Your body RESPONDS the way it used to — instant, powerful, ready. The dread is gone. The excuses stop. You're pulling her close instead of rolling over.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- MONTH 3+ -->
+    <div class="tl-row">
+      <div class="tl-left">
+        <div class="tl-badge">MONTH 3+</div>
+        <div class="tl-benefit">
+          <h3>Hard On Command. Every. Single. Time.</h3>
+          <p>Fully. Rapidly. Reliably. When arousal fires, blood surges in like a dam breaking — filling every inch of erectile tissue until you're bigger, harder, and more swollen than you've been in decades. No pills. No timing. No anxiety. Just raw, on-demand power.</p>
+        </div>
+        <div class="tl-benefit">
+          <h3>Stamina That Turns One Round Into An All-Night Marathon</h3>
+          <p>You don't finish and collapse. You recover. You go AGAIN. Pounding her with dominant power until she's shaking, clawing your back, pulling you deeper — and you're still rock solid. Still in complete control. Still going.</p>
+        </div>
+        <div class="tl-benefit">
+          <h3>The Look In Her Eyes Changes</h3>
+          <p>Not disappointment. Not pity. Not that polite smile that says "it's okay, honey." Pure lust. Admiration. Respect. Like she's looking at the man she married. The man she CHOSE. The man who pins her against the wall and makes her forget every other man exists.</p>
+        </div>
+        <div class="tl-benefit">
+          <h3>Whole-Body Transformation</h3>
+          <p>Blood pressure dropping. Energy through the roof. Belly shrinking. Muscles feeling harder. Walking taller. Radiating the kind of raw, primal confidence that other men respect and women notice from across the room. You didn't just fix your erections. You became a different man.</p>
+        </div>
+      </div>
+      <div class="tl-center"><div class="tl-dot">✓</div></div>
+      <div class="tl-right">
+        <div class="tl-card">
+          <div class="tl-card-top">
+            <div class="tl-avatar"><img src="images/avatar-alan.jpg" alt="Alan M." style="width:100%;height:100%;object-fit:cover;border-radius:50%;"></div>
+            <div>
+              <div class="tl-card-name">Alan M. (63 years old)</div>
+              <div class="tl-card-meta">Verified Customer</div>
+            </div>
+          </div>
+          <p class="tl-card-quote">"Three months in and I feel like a completely different man. Blood pressure is down, energy is way up, and the bedroom stuff... I mean, my wife literally initiated last Tuesday. She hasn't done that in years. My cardiologist says my numbers look better than they have in a decade. Asked what I changed. Told her about the flavanols. She just nodded like it made sense."</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- AZTEC HISTORY -->
+<div class="aztec-section">
+  <div class="aztec-inner">
+    <h2>The Aztec Emperor's 50 Cups: Why Royalty Drank Cacao Before Bed</h2>
+    <img src="images/aztec-hero.png" alt="Aztec cacao ritual" style="width:100%;max-width:560px;border-radius:10px;margin:24px auto 28px;display:block;">
+    <p>When Spanish conquistadors arrived at Montezuma's court in 1519, they recorded something that confused them.</p>
+    <p>The Aztec emperor consumed up to 50 golden goblets of a bitter cacao drink every single day. Not with meals. Not socially. Before retiring to his harem of wives and concubines.</p>
+    <p>His court physician administered it specifically for vigor and stamina.</p>
+    <p>The Aztecs called cacao <em>"yollotl eztli"</em> — blood of the heart. They believed it strengthened the vessels, warmed the body, and restored a man's power. They reserved the most potent cacao preparations for warriors and royalty — men who needed their bodies to perform on command.</p>
+    <p>The Spanish thought it was superstition. Wrote it off as primitive ritual.</p>
+    <div class="aztec-callout">
+      500 years later, Harvard publishes a study on 25,096 men confirming that the active compounds in cacao — flavanols — directly restore the blood vessel function responsible for male erection.
+    </div>
+    <p>Turns out Montezuma wasn't superstitious.</p>
+    <p>He was 500 years ahead of the science.</p>
+  </div>
+</div>
+
+<!-- CRUSH SECTION -->
+<div class="crush-section">
+  <div class="crush-inner">
+    <div class="crush-text">
+      <h2>Neurobella <em>Crushes</em> Every "Cocoa" Powder <em>On The Shelf</em></h2>
+      <p>Neurobella is raw, unprocessed, and loaded with 800mg of the exact flavanols clinically shown to flood nitric oxide into your bloodstream within 2 hours. The same molecule that makes you HARD. Commercial cocoa is cooked, chemically treated, and gutted of everything that actually works. It's designed to taste good on a supermarket shelf. Not to give you an erection.</p>
+    </div>
+    <div class="crush-img">
+      <picture>
+        <source srcset="images/cacao-mobile.jpeg" media="(max-width: 600px)">
+        <img src="images/cacao-vs-supplement.jpeg" alt="Cacao pod with Neurobella capsules">
+      </picture>
+    </div>
+  </div>
+</div>
+
+<!-- COMPARISON TABLE -->
+<div class="comparison">
+  <img src="images/comparison-table.jpeg" alt="Neurobella vs ED Drugs vs Natural Supplements" style="width:100%;max-width:900px;display:block;margin:0 auto;border-radius:12px;">
+</div>
+
+<!-- TESTIMONIALS -->
+<div class="testi-reviews">
+  <h2>What Men Are Saying</h2>
+  <p class="testi-sub">Real men. Real results. Unedited.</p>
+  <div class="testi-masonry">
+
+    <div class="testi-card">
+      <div class="testi-photo"><img src="images/testi-rick.jpg" alt="Rick T."></div>
+      <div class="testi-body">
+        <div class="testi-reviewer">Rick T., 54</div>
+        <div class="testi-meta">Verified Customer</div>
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-headline">"I Stopped Making Excuses To Avoid Sex. That's How I Know It's Working."</div>
+        <p>Gonna be honest here. For the last two years I've been dodging my wife at bedtime. Staying up late watching TV. Saying I'm tired. Picking fights so she wouldn't initiate.<br><br>Because I knew if things started going somewhere... I'd fail. Again.<br><br>I started taking this about 6 weeks ago. Didn't tell her. Didn't want to get her hopes up.<br><br>Around week 3 I noticed I was waking up harder in the mornings. Not full-on teenage boners but... something. More than I'd had in a long time.<br><br>Week 5 we had sex and I didn't go soft halfway through. First time in I don't even know how long.<br><br>I'm not saying I'm 25 again. But I stopped making excuses. And she's noticed. Things between us feel different now. Lighter. Like we used to be.</p>
+      </div>
+    </div>
+
+    <div class="testi-card">
+      <div class="testi-photo"><img src="images/testi-greg.jpg" alt="Greg M."></div>
+      <div class="testi-body">
+        <div class="testi-reviewer">Greg M., 61</div>
+        <div class="testi-meta">Verified Customer</div>
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-headline">"My Body Just... Works Again. No Pill. No Timing. No Anxiety."</div>
+        <p>Viagra worked but it made me feel broken. Like I was some old guy who needed a chemical just to function. Plus the headaches were brutal and my face would get all red — she could literally SEE that I'd taken something.<br><br>This is different. There's no 'event.' No popping a pill 45 minutes before and hoping she's still in the mood by the time it kicks in.<br><br>I just drink it in the morning. And things work when they need to work. Naturally. Like my body remembered how to do this on its own.<br><br>Can't put a price on that feeling.</p>
+      </div>
+    </div>
+
+    <div class="testi-card">
+      <div class="testi-photo"><img src="images/testi-paul.jpg" alt="Paul W."></div>
+      <div class="testi-body">
+        <div class="testi-reviewer">Paul W., 58</div>
+        <div class="testi-meta">Verified Customer</div>
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-headline">"Went Back To My Doctor. He Asked What I Changed."</div>
+        <p>Doc had me on the waitlist for blood pressure meds. Also wanted to talk about 'options' for the bedroom stuff — which I was NOT ready for.<br><br>Told him give me 90 days first.<br><br>Started this. Didn't change much else honestly. Maybe walked a bit more.<br><br>Went back three months later. BP was down 11 points. He actually paused and double-checked the machine.<br><br>Asked me what I was doing different. Told him about the flavanols. He pulled up some research right there in the office and said 'yeah, the data on this is actually pretty strong.'<br><br>No meds. No prescriptions. Just this stuff every morning with my coffee.</p>
+      </div>
+    </div>
+
+    <div class="testi-card">
+      <div class="testi-photo"><img src="images/testi-danny.jpg" alt="Danny L."></div>
+      <div class="testi-body">
+        <div class="testi-reviewer">Danny L., 47</div>
+        <div class="testi-meta">Verified Customer</div>
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-headline">"I Don't Have To Think About It Anymore. That's The Best Part."</div>
+        <p>The worst thing about ED isn't the sex part. It's the THINKING about it. All day. Every time she touches you. Every time things start heading that direction.<br><br>Will it work tonight? What if it doesn't? Maybe I should take something just in case...<br><br>That mental loop was eating me alive.<br><br>Now I just... don't think about it. Things happen naturally. I get hard when I'm supposed to get hard. Done.<br><br>That headspace shift alone was worth every penny.</p>
+      </div>
+    </div>
+
+    <div class="testi-card">
+      <div class="testi-photo"><img src="images/testi-carl.jpg" alt="Carl B."></div>
+      <div class="testi-body">
+        <div class="testi-reviewer">Carl B., 63</div>
+        <div class="testi-meta">Verified Customer</div>
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-headline">"$380/Month On Cialis. This Works Better And Costs Me Nothing Compared To That."</div>
+        <p>I was spending almost four hundred bucks a month on Cialis through one of those online clinics. And yeah it worked — but I was dependent on it. Couldn't even CONSIDER sex without it. That messed with me psychologically more than I admitted.<br><br>Been on Neurobella about 10 weeks. Dropped the Cialis at week 6. Nervous as hell about it.<br><br>Worked fine. Better than fine actually. No weird head pressure. No stuffy nose. No planning the whole evening around when I took a pill.<br><br>And I'm saving almost $400 a month. My wife joked that I should invest the savings. I told her I already did.</p>
+      </div>
+    </div>
+
+    <div class="testi-card">
+      <div class="testi-photo"><img src="images/testi-mike.jpg" alt="Mike H."></div>
+      <div class="testi-body">
+        <div class="testi-reviewer">Mike H., 52</div>
+        <div class="testi-meta">Verified Customer</div>
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-headline">"Morning Wood Came Back. Didn't Realize How Much I Missed It."</div>
+        <p>This sounds stupid but — morning wood. That's how I knew something was actually changing.<br><br>Hadn't woken up hard in... god, maybe two years? Started this and around week 3, there it was. Like oh. Right. My body still knows how to do this.<br><br>Something about that was emotional honestly. Like a signal that things aren't broken permanently. That I'm not just declining and there's nothing I can do about it.<br><br>I'm only 52. Way too young to feel like that part of my life is over.</p>
+      </div>
+    </div>
+
+    <div class="testi-card">
+      <div class="testi-photo"><img src="images/testi-warren.jpg" alt="Warren S."></div>
+      <div class="testi-body">
+        <div class="testi-reviewer">Warren S., 73</div>
+        <div class="testi-meta">Verified Customer</div>
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-headline">"My Wife Thinks I'm On Something. I Am. It's Cocoa."</div>
+        <p>She actually asked me if I went to one of those testosterone clinics. Because 'something's different.' Her words.<br><br>Nope. It's cocoa. Clinical-grade cocoa with actual flavanols in it. I know it sounds ridiculous. Believe me, I thought so too.<br><br>But the erections are harder. They last. I'm initiating again instead of avoiding. And the energy during the day is noticeably better too — wasn't expecting that part.<br><br>Three months ago I was seriously considering those shockwave therapy things that cost $3,000. Glad I didn't.</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- GUARANTEE -->
+<div class="guarantee">
+  <div class="guarantee-inner">
+    <div class="guarantee-copy">
+      <h2>"If We Don't Help You Get Hard Again, We Don't Want Your Money."</h2>
+      <p>If this formula doesn't restore firmer erections, better stamina, and the confidence of knowing your body will respond when you need it to — we don't deserve a cent.</p>
+      <p>We know this works. Harvard spent a decade studying it across 25,096 men. The EFSA reviewed the evidence and approved the health claim. 200+ clinical studies confirm the mechanism.</p>
+      <p>But we also know it's not going to work for every single man. If you're among the roughly 10–15% without results, reach out within 90 days for a 100% no-questions-asked refund.</p>
+      <p style="margin-top:20px;">Email <a href="mailto:support@neuro-bella.com">support@neuro-bella.com</a> or call <span class="phone">(447) 747-7315</span>. Every penny back. No hassle. Less than 1% of customers ever ask.</p>
+    </div>
+    <div class="guarantee-img">
+      <img src="images/guarantee-bottle.jpeg" alt="Neurobella Cocoa ED bottle">
+    </div>
+  </div>
+  <div class="cta-block" style="margin-top:40px;">
+    <button class="cta-btn-big">TRY NEUROBELLA NOW</button>
+    <div class="deal-row"><div class="deal-label">DEAL ENDING IN:</div><div class="countdown-timer" id="guar-countdown">14:00</div></div>
+  </div>
+</div>
+
+<!-- FULL FAQ -->
+<div class="full-faq">
+  <h2>Frequently Asked Questions</h2>
+  <div class="faq">
+    <details class="faq-item"><summary>Is this just another supplement that does nothing?</summary><p>Fair. You've probably tried testosterone boosters, gas station pills, and whatever else showed up in your Facebook ads at 2am. None of them worked because none of them addressed the actual problem — damaged blood vessels that can't deliver blood where it needs to go. Neurobella uses the exact high-dose flavanols studied by Harvard on 21,442 men. Same compound. Clinical dose — 1200mg across two capsules daily. This isn't a proprietary blend of mystery herbs. It's a clinically-validated mechanism with published results.</p></details>
+    <details class="faq-item"><summary>How is this different from Viagra or Cialis?</summary><p>Viagra forces blood flow with a chemical sledgehammer — for 4-6 hours. Then it's gone. And you get headaches, flushing, nasal congestion, and the psychological weight of needing a pill to function. Neurobella repairs the blood vessels themselves. It's not masking the problem for a few hours — it's reversing the vascular damage causing the problem. After 6-8 weeks, your body works on its own. No timing. No planning. No pill in your pocket "just in case."</p></details>
+    <details class="faq-item"><summary>How long until it actually works?</summary><p>Honest answer: most men notice the first signs around weeks 3-4. Morning erections returning. A bit more firmness. Feeling "warmer" down there. The full transformation — reliable hardness, lasting stamina, consistent drive — usually hits around weeks 6-8. This isn't instant like a drug. It's rebuilding your vascular system. That takes time. But it LASTS.</p></details>
+    <details class="faq-item"><summary>I'm 60+. Am I too far gone for this?</summary><p>No. The Harvard study included men up to their 70s and the flavanols worked regardless of age. Here's why: your blood vessels aren't dead — they're damaged. The endothelium (inner lining) is stiff and coated with plaque. Flavanols repair that lining and restore nitric oxide production at ANY age. Will it work faster for a 45-year-old than a 68-year-old? Probably. Will it work for both? The data says yes.</p></details>
+    <details class="faq-item"><summary>What if my ED is psychological, not physical?</summary><p>Here's what nobody tells you — it's almost never purely psychological. If you're over 40 and struggling, there's a vascular component. Period. But even if anxiety is part of it, think about this: performance anxiety comes from unreliable erections. Fix the erections and the anxiety disappears on its own. Most men report that once they KNOW their body works reliably, the mental spiral stops completely.</p></details>
+    <details class="faq-item"><summary>Can I take this with my blood pressure medication?</summary><p>Flavanols aren't a drug. They don't force blood pressure down artificially. They repair the flexibility of your blood vessel walls — which is what blood pressure medication is TRYING to do, just differently. That said, we always recommend telling your doctor. Many men report their BP numbers improving enough that their doctor reduces or eliminates the meds. But that's a conversation between you and them.</p></details>
+    <details class="faq-item"><summary>Will my wife know I'm taking something for ED?</summary><p>They're capsules. Look like any other daily vitamin or fish oil. No embarrassing labels — no blue tablets she spots in your bag. No flushed red face that screams "I took something." She'll notice the RESULTS — the confidence, the initiation, the hardness — but she won't know how. Unless you tell her.</p></details>
+    <details class="faq-item"><summary>Why haven't I heard about this before if it actually works?</summary><p>Because nobody makes billions from cocoa flavanols. Pfizer made $1.9 billion on Viagra last year. Pharmaceutical companies have zero incentive to publicize a natural compound that makes their products obsolete. The research exists — Harvard, peer-reviewed, 21,442 men — but research doesn't have a marketing budget. Viagra does.</p></details>
+    <details class="faq-item"><summary>Isn't this just cocoa in a pill?</summary><p>No. And this matters. The cocoa you buy at the grocery store has been dutch-processed — meaning the flavanols (the part that actually works) have been destroyed by heat treatment. What's left is flavor and sugar. Neurobella contains 1200mg of clinical-grade flavanol extract — the exact dose proven in studies. Taking a regular cocoa supplement for your blood vessels is like drinking non-alcoholic beer to get drunk. Same name. Completely different substance.</p></details>
+    <details class="faq-item"><summary>What if it doesn't work for me?</summary><p>Then you get your money back. Full stop. We give you [INSERT GUARANTEE LENGTH] to try it completely risk-free. Take it every day. Give it the full 8 weeks. If you don't feel a meaningful difference in your erections, your blood pressure, your drive — we refund everything. No argument. No hoops. You either feel the difference or you pay nothing.</p></details>
+    <details class="faq-item"><summary>Do I have to take it forever?</summary><p>Not necessarily. Many men use it daily for 3-6 months while their vascular system repairs, then reduce to a maintenance dose. Think of it like this — your blood vessels didn't deteriorate overnight and they won't stay healthy if you go back to doing nothing. But this isn't a dependency situation like Viagra where the moment you stop, everything stops. The repair is cumulative.</p></details>
+    <details class="faq-item"><summary>I've been to testosterone clinics and they didn't fix my erections. Why would this?</summary><p>Because testosterone isn't your problem. Most men with ED have NORMAL testosterone. The issue is blood flow — specifically, damaged endothelial cells that can't produce enough nitric oxide to dilate your penile arteries. You can have the testosterone of a 25-year-old and STILL can't get hard if your blood vessels won't open. That's what Neurobella fixes. The plumbing, not the hormones.</p></details>
+    <details class="faq-item"><summary>My ED came on gradually. Does that mean it's just aging and nothing will help?</summary><p>Gradual onset is actually the BEST indicator that this will work for you. It means your blood vessels have been slowly declining — which is exactly what flavanols reverse. Sudden ED is usually psychological or nerve-related. Gradual ED that gets worse year after year? That's vascular. That's plaque buildup and endothelial damage. That's precisely what this was designed for.</p></details>
+    <details class="faq-item"><summary>I can still get erections sometimes — just not reliable ones. Is this for me?</summary><p>You're the PERFECT candidate. Inconsistent erections mean your vascular system is partially compromised — enough blood gets through sometimes, but not reliably. You're in the window where repair is fastest and most noticeable. The men who see the most dramatic results aren't the ones with zero function — they're the ones like you, where the system is struggling but not completely shut down.</p></details>
+    <details class="faq-item"><summary>Do I have to choke down giant horse pills?</summary><p>Two capsules. That's it. About the size of a standard fish oil pill — nothing crazy. Take them with your morning coffee or water and you're done for the day. No powders to mix. No disgusting shakes. No timing around meals or sex. Two capsules, once a day, same time you're already taking whatever else is in your medicine cabinet. The men who actually see results aren't the disciplined ones — they're the ones who picked something simple enough to do every day without thinking about it.</p></details>
+  </div>
+</div>
+
+<!-- STICKY BAR -->
+<div class="sticky-bar">
+  <div class="sticky-sub">Subscribe &amp; Save <span class="off-tag">40% OFF</span></div>
+  <div class="sticky-trust">
+    <span>🛡 90-Day Risk-Free Trial</span>
+    <span>✓ Works for Men 40–75+</span>
+  </div>
+  <button class="sticky-cta">ADD TO CART $33.74</button>
+</div>
+
+<script>
+  (function() {
+    var grid = document.querySelector('.testi-grid');
+    var dots = document.querySelectorAll('.press-dots span');
+    if (!grid || !dots.length) return;
+    function updateDots() {
+      var idx = Math.round(grid.scrollLeft / grid.clientWidth);
+      dots.forEach(function(d, i) { d.classList.toggle('active', i === idx); });
+    }
+    grid.addEventListener('scroll', updateDots, { passive: true });
+  })();
+
+  function pressScrollTo(idx) {
+    var grid = document.querySelector('.testi-grid');
+    if (!grid) return;
+    grid.scrollTo({ left: idx * grid.clientWidth, behavior: 'smooth' });
+  }
+
+  (function() {
+    var grid = document.querySelector('.stats-grid');
+    var dots = document.querySelectorAll('.stats-dots span');
+    if (!grid || !dots.length) return;
+    function updateDots() {
+      var idx = Math.round(grid.scrollLeft / grid.clientWidth);
+      dots.forEach(function(d, i) { d.classList.toggle('active', i === idx); });
+    }
+    grid.addEventListener('scroll', updateDots, { passive: true });
+  })();
+
+  function statsScrollTo(idx) {
+    var grid = document.querySelector('.stats-grid');
+    if (!grid) return;
+    grid.scrollTo({ left: idx * grid.clientWidth, behavior: 'smooth' });
+  }
+
+  function toggleUgcVideo(card) {
+    var video = card.querySelector('.ugc-video');
+    var play = card.querySelector('.ugc-play');
+    if (!video) return;
+    if (video.paused) { video.muted = false; video.play(); play.style.display = 'none'; }
+    else { video.pause(); play.style.display = 'flex'; }
+  }
+
+  const images = [
+    'images/img1.jpeg',
+    'images/img2.jpeg',
+    'images/img3.jpeg',
+    'images/img4.jpeg',
+    'images/img5.jpeg',
+    'images/img6.jpeg',
+    'images/img7.jpeg',
+    'images/img8.jpeg',
+    'images/img9.jpeg',
+    'images/img10.jpeg',
+    'images/img11.jpeg',
+  ];
+  let current = 0;
+
+  function setImg(idx) {
+    current = idx;
+    document.getElementById('mainImgEl').src = images[idx];
+    document.querySelectorAll('.gallery-thumbs .thumb').forEach((t,i) => t.classList.toggle('active', i===idx));
+  }
+
+  function changeImg(dir) {
+    setImg((current + dir + images.length) % images.length);
+  }
+
+  (function() {
+    var total = 14 * 60;
+    var els = [document.getElementById('sci-countdown'), document.getElementById('guar-countdown')];
+    setInterval(function() {
+      if (total <= 0) { els.forEach(function(el){ if(el) el.textContent = '00:00'; }); return; }
+      total--;
+      var m = Math.floor(total / 60);
+      var s = total % 60;
+      var str = (m < 10 ? '0' : '') + m + ':' + (s < 10 ? '0' : '') + s;
+      els.forEach(function(el){ if(el) el.textContent = str; });
+    }, 1000);
+  })();
+</script>
+
+</body>
+</html>
